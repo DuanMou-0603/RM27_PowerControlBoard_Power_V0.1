@@ -10533,83 +10533,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "power:+10V")
-		(at 356.87 129.54 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7ea7e8b6-dfc0-4838-a8b5-addc08126ca6")
-		(property "Reference" "#PWR026"
-			(at 353.06 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+10VB"
-			(at 362.712 129.54 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 356.87 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 356.87 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+10V\""
-			(at 356.87 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b3264e82-27c0-45cb-b1f4-17e83c9d2fe8")
-		)
-		(instances
-			(project "Powercontrol_power_V0.0.1"
-				(path "/d51b850c-1b80-4ba7-9e90-d5c6f11da733"
-					(reference "#PWR026")
-					(unit 1)
-				)
-			)
-		)
-	)
+	(no_connect (at 356.87 129.54) (uuid "6dd7e2fc-2379-4832-9914-8c158ca5beec"))
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
 		(at 45.72 48.26 180)
@@ -11516,83 +11440,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "power:+10V")
-		(at 344.17 116.84 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9035aa2e-05c3-45ac-8bd6-0ca147677611")
-		(property "Reference" "#PWR01"
-			(at 347.98 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+10VA"
-			(at 338.328 116.84 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 344.17 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 344.17 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+10V\""
-			(at 344.17 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cc59683e-4aaa-4f68-b034-319f7c398093")
-		)
-		(instances
-			(project "Powercontrol_power_V0.0.1"
-				(path "/d51b850c-1b80-4ba7-9e90-d5c6f11da733"
-					(reference "#PWR01")
-					(unit 1)
-				)
-			)
-		)
-	)
+	(no_connect (at 344.17 116.84) (uuid "b9f584bb-87b9-4c7c-87bc-f833f3f53f50"))
 	(symbol
 		(lib_id "Device:R_Small")
 		(at 148.59 215.9 90)
@@ -12488,7 +12336,7 @@
 				)
 			)
 		)
-		(property "Value" "+10VB"
+		(property "Value" "+10V"
 			(at 121.92 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13304,7 +13152,7 @@
 				)
 			)
 		)
-		(property "Value" "+10VA"
+		(property "Value" "+10V"
 			(at 52.07 173.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13711,7 +13559,7 @@
 				)
 			)
 		)
-		(property "Value" "+10VA"
+		(property "Value" "+10V"
 			(at 112.268 215.9 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14029,7 +13877,7 @@
 				)
 			)
 		)
-		(property "Value" "+10VB"
+		(property "Value" "+10V"
 			(at 112.268 241.3 90)
 			(show_name no)
 			(do_not_autoplace no)
